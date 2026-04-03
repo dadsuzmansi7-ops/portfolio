@@ -1,0 +1,40 @@
+/* Body styling */
+body {
+  font-family: Arial;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar */
+.navbar {
+  background-color: black;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+/* Hero Section */
+.hero {
+  background-color: lightblue;
+  text-align: center;
+  padding: 50px;
+}
+
+/* About Section */
+.about {
+  padding: 20px;
+  background-color: #f4f4f4;
+}
+
+/* Skills */
+.skills {
+  padding: 20px;
+}
+
+/* Contact */
+.contact {
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
